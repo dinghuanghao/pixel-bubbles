@@ -29,7 +29,8 @@ const musicUrl = musicArg === 'synth' ? null : musicArg || TRACK.url;
 const sceneArg = q.has('scene') ? Math.max(0, Math.min(scenes.length - 1, +q.get('scene') || 0)) : null;
 
 function fit() {
-  const k = Math.max(1, Math.floor(Math.min(innerWidth / W, (innerHeight - 40) / H)));
+  // 下面两行提示（各 20px，见 index.html）加间距要留够，不然画面加文字比窗口高，居中后上下都会被裁掉
+  const k = Math.max(1, Math.floor(Math.min(innerWidth / W, (innerHeight - 52) / H)));
   canvas.style.width = W * k + 'px';
   canvas.style.height = H * k + 'px';
 }
