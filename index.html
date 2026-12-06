@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Bubbles</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #05060f; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 6px; }
+  canvas { image-rendering: pixelated; image-rendering: crisp-edges; cursor: none; touch-action: none; }
+  /* 画面下面两行字：每一项之间留出空隙，一行排开 */
+  #hud, #hint { display: flex; gap: 26px; justify-content: center; white-space: nowrap; color: #c9c0f5; font: 13px/1.5 ui-monospace, Menlo, monospace; letter-spacing: 0.03em; pointer-events: none; }
+  #hint { color: #8d83c4; }
+  #lang { position: fixed; top: 10px; right: 12px; padding: 3px 10px; border: 1px solid #4a4180; border-radius: 3px; background: #14122e; color: #b9aef0; font: 12px ui-monospace, Menlo, monospace; cursor: pointer; }
+  #lang:hover { background: #221e4a; }
+  body.rec #lang { display: none; }
+  body.rec #hud, body.rec #hint { display: none; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud"></div>
+<div id="hint"></div>
+<button id="lang" type="button"></button>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

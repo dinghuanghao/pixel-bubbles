@@ -1,0 +1,13 @@
+{
+  "name": "pixel-bubbles",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 5178",
+    "test": "node tools/smoke.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.43.1"
+  }
+}
